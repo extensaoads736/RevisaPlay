@@ -1,0 +1,24 @@
+RevisaPlay - revisão de matemática do Ensino Médio
+
+COMO ABRIR: dê dois cliques em index.html. As páginas e os jogos funcionam assim.
+O LOGIN com banco de dados só funciona com o site publicado em um endereço https
+(GitHub Pages, Netlify...) e com a Project URL preenchida em supabase-config.js.
+
+CONFIGURAR O BANCO (Supabase)
+  1. Rode revisaplay-supabase.sql no SQL Editor do Supabase (uma vez).
+  2. Abra supabase-config.js e troque COLE_AQUI_A_PROJECT_URL pela Project URL
+     (Project Settings > API). A chave que já está lá é a pública, pode ficar no site.
+  3. Nunca coloque a chave service_role/secret em nenhum arquivo do site.
+
+PÁGINAS
+  index.html, recursos.html, como-funciona.html, materias.html,
+  aprender.html e praticar.html (abrem pelos botões de materias.html), entrar.html
+
+CÓDIGO
+  styles.css   estilos
+  util.js      funções comuns (gráficos, progresso, tela final)
+  auth.js      cadastro, login, sair e salvamento do XP no banco
+  conteudo.js  TEXTOS das explicações de cada matéria
+  jogos.js     os 5 jogos
+  app.js       montagem das páginas
+  supabase-config.js  URL e chave pública do Supabase

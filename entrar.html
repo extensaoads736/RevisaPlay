@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar — RevisaPlay</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><nav class="wrap"><a class="logo" href="index.html"><i>✦</i>Revisa<span>Play</span></a>
+<div class="links"><a href="index.html">Início</a><a href="recursos.html">Recursos</a><a href="como-funciona.html">Como funciona</a><a href="materias.html">Matérias</a></div>
+<div class="acts" id="acts"><a class="btn s" href="entrar.html#login">Entrar</a><a class="btn p" href="entrar.html#cadastro">Criar conta</a></div></nav></header>
+<main><section><div class="wrap"><div class="box" id="auth"><h1 id="title" style="font-size:30px;margin:0 0 18px;letter-spacing:-1px"></h1>
+<div class="tabs"><button id="tl" type="button">Entrar</button><button id="tc" type="button">Criar conta</button></div>
+<form id="login"><div class="fld"><label for="le">E-mail</label><input id="le" type="email" placeholder="voce@exemplo.com" required></div>
+<div class="fld"><label for="lp">Senha</label><input id="lp" type="password" placeholder="Sua senha" required></div>
+<p class="err" id="lerr" role="alert"></p><button class="btn p" type="submit">Entrar →</button><p class="alt">Ainda não tem conta? <a href="#cadastro" data-tab="cadastro">Criar conta</a></p></form>
+<form id="signup" style="display:none"><div class="fld"><label for="nome">Seu nome</label><input id="nome" placeholder="Como podemos te chamar?" required></div>
+<div class="fld"><label for="se">E-mail</label><input id="se" type="email" placeholder="voce@exemplo.com" required></div>
+<div class="fld"><label for="role">Quero acessar como</label><select id="role"><option>Aluno(a)</option><option>Professor(a)</option></select></div>
+<div class="fld"><label for="pw">Senha</label><input id="pw" type="password" placeholder="Mínimo de 6 caracteres" required></div>
+<div class="fld"><label for="pw2">Confirmar senha</label><input id="pw2" type="password" placeholder="Repita a senha" required></div>
+<p class="err" id="err" role="alert"></p><button class="btn p" type="submit">Criar conta →</button>
+<p class="alt">Já tem conta? <a href="#login" data-tab="login">Entrar</a></p></form>
+<p class="alt" id="cfgmsg" style="font-size:12px"></p></div></div></section></main>
+<footer><div class="wrap">RevisaPlay · Revisão de matemática do Ensino Médio · Projeto acadêmico de tecnologia educacional · 2026</div></footer>
+<div class="toast" id="toast" role="status"></div><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="supabase-config.js"></script><script src="util.js"></script><script src="auth.js"></script><script src="conteudo.js"></script><script src="jogos.js"></script><script src="app.js"></script></body></html>
